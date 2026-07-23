@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daniels World</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Playfair Display for elegant headings, Inter for clean body text -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==============================
+       FLOATING WHATSAPP BUTTON
+       Always visible on every scroll
+  ============================== -->
+  <a href="https://wa.me/2348161548158" target="_blank" class="whatsapp-float" aria-label="Order on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+      <path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.126 1.532 5.859L.057 23.428a.75.75 0 00.921.921l5.569-1.475A11.943 11.943 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.92 0-3.722-.5-5.29-1.376l-.38-.215-3.938 1.043 1.043-3.938-.215-.38A9.943 9.943 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/>
+    </svg>
+    <span>Order Now</span>
+  </a>
+
+  <!-- ==============================
+       NAVBAR
+  ============================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">
+      <span class="brand-d">D</span>aniels World
+    </div>
+    <button class="nav-menu-btn" id="menuBtn" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#surprise">Surprise Packages</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="https://wa.me/2348161548158" target="_blank" class="nav-cta">Order Now</a></li>
+    </ul>
+  </nav>
+
+  <!-- ==============================
+       HERO SECTION
+  ============================== -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Welcome to</p>
+      <h1 class="hero-title">
+        Daniels<br>
+        <em>World</em>
+      </h1>
+      <p class="hero-tagline">For the love of deliciousness</p>
+      <p class="hero-sub">Catering · Rentals · Surprise Packages · Nationwide Delivery 🇳🇬</p>
+      <div class="hero-btns">
+        <a href="https://wa.me/2348161548158" target="_blank" class="btn-primary">
+          Order on WhatsApp
+        </a>
+        <a href="#services" class="btn-ghost">See Our Services</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">scroll ↓</div>
+  </section>
+
+  <!-- ==============================
+       TAGLINE STRIP
+  ============================== -->
+  <div class="strip">
+    <div class="strip-track">
+      <span>🍽️ Catering Services</span>
+      <span class="strip-dot">✦</span>
+      <span>🎉 Surprise Packages</span>
+      <span class="strip-dot">✦</span>
+      <span>🪑 Event Rentals</span>
+      <span class="strip-dot">✦</span>
+      <span>🚚 Nationwide Delivery</span>
+      <span class="strip-dot">✦</span>
+      <span>🍽️ Catering Services</span>
+      <span class="strip-dot">✦</span>
+      <span>🎉 Surprise Packages</span>
+      <span class="strip-dot">✦</span>
+      <span>🪑 Event Rentals</span>
+      <span class="strip-dot">✦</span>
+      <span>🚚 Nationwide Delivery</span>
+      <span class="strip-dot">✦</span>
+    </div>
+  </div>
+
+  <!-- ==============================
+       SERVICES SECTION
+  ============================== -->
+  <section class="services" id="services">
+    <div class="section-container">
+      <p class="section-eyebrow">What We Offer</p>
+      <h2 class="section-title">Our Services</h2>
+      <p class="section-sub">Everything you need from your plate to your party</p>
+
+      <div class="services-grid">
+
+        <!-- Kitchen -->
+        <div class="service-scroll">
+  <img src="https://i.imgur.com/mEseDf8.jpeg" class="service-img" alt="Food">
+  <img src="https://i.imgur.com/rauTHtn.jpeg" class="service-img" alt="Food">
+  <img src="https://i.imgur.com/m5QTwIL.jpeg" class="service-img" alt="Food">
+  <img src="https://i.imgur.com/o0NUnCE.jpeg" class="service-img" alt="Food">
+  <img src="https://i.imgur.com/M8CMTvk.jpeg" class="service-img" alt="Food">
+</div>
+          <h3>Daniels Kitchen</h3>
+          <p>Professional catering for indoor and outdoor events of any size. From intimate dinners to large gatherings we bring the feast to you.</p>
+          <ul class="service-list">
+            <li>Catering for indoor & outdoor events</li>
+            <li>Bulk food orders</li>
+            <li>Custom menus available</li>
+          </ul>
+          <a href="https://wa.me/2348161548158?text=Hi%20Daniels%20World!%20I%27d%20like%20to%20enquire%20about%20catering%20services." target="_blank" class="service-btn">Enquire Now</a>
+        </div>
+
+        <!-- Rentals -->
+        <div class="service-card" data-index="02">
+          <div class="service-scroll">
+  <img src="https://i.imgur.com/yqEXq7c.jpeg" class="service-img" alt="Event">
+  <img src="https://i.imgur.com/CDB9Noq.jpeg" class="service-img" alt="Event">
+</div>
+          <h3>Event Rentals</h3>
+          <p>Everything your event needs  from seating to stunning décor. We supply quality equipment so your occasion looks exactly how you imagined.</p>
+          <ul class="service-list">
+            <li>Event chairs & tables</li>
+            <li>Décor & setup</li>
+            <li>Event equipment</li>
+          </ul>
+          <a href="https://wa.me/2348161548158?text=Hi%20Daniels%20World!%20I%27d%20like%20to%20enquire%20about%20event%20rentals." target="_blank" class="service-btn">Enquire Now</a>
+        </div>
+
+        <!-- Surprise Packages -->
+        <div class="service-card featured-card" data-index="03">
+          <div class="service-scroll">
+        <img src="https://i.imgur.com/DEZb623.jpeg" class="service-img" alt="Surprise">
+       <img src="https://i.imgur.com/mlmHVK3.jpeg" class="service-img" alt="Surprise">
+        </div>
+          <h3>Surprise Packages</h3>
+          <p>Make someone's day unforgettable. Our surprise packages are crafted with love  perfect for birthdays, anniversaries, and special moments.</p>
+          <ul class="service-list">
+            <li>Food trays & gift boxes</li>
+            <li>Money bouquets</li>
+            <li>Birthday setups</li>
+            <li>Quality thrift wears</li>
+          </ul>
+          <a href="#surprise" class="service-btn">See Packages</a>
+        </div>
+
+        <!-- Delivery -->
+        <div class="service-card" data-index="04">
+          <img src="https://images.unsplash.com/photo-1526367790999-0150786686a2?w=400&q=80" class="service-img" alt="Delivery">
+          <h3>Nationwide Delivery</h3>
+          <p>We don't just serve your city  we deliver across Nigeria. Order from anywhere and we'll bring the deliciousness to your door.</p>
+          <ul class="service-list">
+            <li>Delivery across Nigeria</li>
+            <li>Careful packaging</li>
+            <li>Timely delivery</li>
+          </ul>
+          <a href="https://wa.me/2348161548158?text=Hi%20Daniels%20World!%20I%27d%20like%20to%20enquire%20about%20delivery." target="_blank" class="service-btn">Enquire Now</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==============================
+       SURPRISE PACKAGES SECTION
+  ============================== -->
+<section class="surprise" id="surprise">
+    <div class="section-container">
+      <p class="section-eyebrow">Make It Special</p>
+      <h2 class="section-title">Surprise Packages</h2>
+      <p class="section-sub">Curated with care for the people you love</p>
+
+      <div class="packages-grid">
+
+        <img src="https://i.imgur.com/M8CMTvk.jpeg" class="package-img" alt="Food Tray">
+          <h4>Food Tray Surprise</h4>
+          <p>Jollof rice, small chops, grilled chicken beautifully arranged and delivered fresh. Perfect for birthdays and celebrations.</p>
+          <a href="https://wa.me/2348161548158?text=Hi!%20I%27d%20like%20to%20order%20a%20Food%20Tray%20Surprise%20package." target="_blank" class="package-btn">Order This</a>
+        </div>
+
+        <div class="package-card">
+          <img src="https://i.imgur.com/rauTHtn.jpeg" class="package-img" alt="Breakfast in Bed">
+          <h4>Breakfast in Bed</h4>
+          <p>The perfect romantic gesture — a gorgeous breakfast package delivered to surprise your partner on their birthday or anniversary.</p>
+          <a href="https://wa.me/2348161548158?text=Hi!%20I%27d%20like%20to%20order%20a%20Breakfast%20in%20Bed%20package." target="_blank" class="package-btn">Order This</a>
+        </div>
+
+        <div class="package-card">
+          <img src="https://i.imgur.com/DEZb623.jpeg" class="package-img" alt="Money Bouquet">
+          <h4>Money Cake & Bouquet</h4>
+          <p>A stunning money bouquet or cake layered with snacks and treats — the gift that makes people scream. Great for any occasion.</p>
+          <a href="https://wa.me/2348161548158?text=Hi!%20I%27d%20like%20to%20order%20a%20Money%20Cake%20or%20Bouquet%20package." target="_blank" class="package-btn">Order This</a>
+        </div>
+
+        <div class="package-card">
+          <img src="https://i.imgur.com/m5QTwIL.jpeg" class="package-img" alt="Office Lunch">
+          <h4>Office Surprise Lunch</h4>
+          <p>Surprise your colleague, employee, or loved one at their workplace. We deliver a full surprise lunch setup to their office.</p>
+          <a href="https://wa.me/2348161548158?text=Hi!%20I%27d%20like%20to%20order%20an%20Office%20Surprise%20Lunch." target="_blank" class="package-btn">Order This</a>
+        </div>
+
+        <div class="package-card">
+          <img src=https://i.imgur.com/9Ls9f6Y.jpeg class="package-img" alt="Birthday Setup">
+          <h4>Birthday Setup</h4>
+          <p>Full birthday setup — décor, food, gift boxes, and more. We handle everything so you can focus on making memories.</p>
+          <a href="https://wa.me/2348161548158?text=Hi!%20I%27d%20like%20to%20enquire%20about%20a%20Birthday%20Setup." target="_blank" class="package-btn">Order This</a>
+        </div>
+
+        <div class="package-card">
+          <img src="https://i.imgur.com/8jBDYhU.jpeg" class="package-img" alt="Thrift Wear">
+          <h4>Thrift Wear Surprise</h4>
+          <p>Quality thrift fashion pieces wrapped beautifully as a gift. Stylish, affordable, and thoughtful — fashion meets surprise.</p>
+          <a href="https://wa.me/2348161548158?text=Hi!%20I%27d%20like%20to%20enquire%20about%20Thrift%20Wear%20packages." target="_blank" class="package-btn">Order This</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==============================
+       CONTACT SECTION
+  ============================== -->
+  <section class="contact" id="contact">
+    <div class="section-container">
+      <p class="section-eyebrow">Reach Us</p>
+      <h2 class="section-title">Let's Make It Happen</h2>
+      <p class="section-sub">Ready to order or have a question? We're one message away.</p>
+
+      <div class="contact-grid">
+
+        <a href="https://wa.me/2348161548158" target="_blank" class="contact-card whatsapp-card">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.126 1.532 5.859L.057 23.428a.75.75 0 00.921.921l5.569-1.475A11.943 11.943 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.92 0-3.722-.5-5.29-1.376l-.38-.215-3.938 1.043 1.043-3.938-.215-.38A9.943 9.943 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/>
+            </svg>
+          </div>
+          <div>
+            <p class="contact-label">WhatsApp / Call</p>
+            <p class="contact-value">08161548158</p>
+          </div>
+        </a>
+
+        <a href="tel:07076189999" class="contact-card">
+    <div class="contact-icon">
+        <i class="fa-solid fa-phone"></i>
+    </div>
+    <div>
+        <p class="contact-label">Manager</p>
+        <p class="contact-value">07076189999</p>
+    </div>
+</a>
+
+<a href="https://tiktok.com/@DanielsKitchens" target="_blank" class="contact-card">
+    <div class="contact-icon">
+        <i class="fa-brands fa-tiktok"></i>
+    </div>
+    <div>
+        <p class="contact-label">TikTok</p>
+        <p class="contact-value">@DanielsKitchens</p>
+    </div>
+</a>
+
+        <a href="https://instagram.com/DanielsKitchen" target="_blank" class="contact-card">
+    <div class="contact-icon">
+        <i class="fa-brands fa-instagram"></i>
+    </div>
+    <div>
+        <p class="contact-label">Instagram</p>
+        <p class="contact-value">@DanielsKitchen</p>
+    </div>
+</a>
+
+<a href="https://facebook.com/DanielsKitchen" target="_blank" class="contact-card">
+    <div class="contact-icon">
+        <i class="fa-brands fa-facebook-f"></i>
+    </div>
+    <div>
+        <p class="contact-label">Facebook</p>
+        <p class="contact-value">Daniels Kitchen</p>
+    </div>
+</a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==============================
+       FOOTER
+  ============================== -->
+  <footer class="footer">
+    <p class="footer-brand">Daniels World</p>
+    <p class="footer-tagline">For the love of deliciousness 🍽️</p>
+    <p class="footer-copy">© 2026 Daniels World. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
